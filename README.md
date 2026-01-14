@@ -33,6 +33,10 @@ A Python-based modular penetration testing toolkit created for educational and i
 3. Run toolkit:
    python main.py
 
+## output
+
+<img width="836" height="718" alt="Image" src="https://github.com/user-attachments/assets/b7fd6c71-1d91-4c2a-8b55-fbe2a78f3fda" />
+
 ---
 
 ## Legal Disclaimer
