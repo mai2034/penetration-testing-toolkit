@@ -1,3 +1,15 @@
+COMPANY: CODTECH IT SOLUTIONS
+
+NAME: SOLANKI MAITRY SANJAYKUMAR
+
+INTERN ID: CMJTLT7UC0
+
+DOMAIN: Cyber Security & Ethical Hacking
+
+DURATION: 6 Months
+
+MENTOR: NEELA SANTOSH
+
 # Penetration Testing Toolkit
 
 ## Internship Task – 3
